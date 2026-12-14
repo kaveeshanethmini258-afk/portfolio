@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaveesha Nethmini | Business Information Systems Undergraduate</title>
+<meta name="description" content="Portfolio of Kaveesha Nethmini, a Business Information Systems undergraduate at the University of Sri Jayewardenepura with experience in web development, databases and IT projects.">
+<meta name="theme-color" content="#0B2545">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B2545;--deep:#13315C;--blue:#1F5FBF;--sky:#4C8DFF;--ice:#EAF1FB;--mist:#F6F9FE;--ink:#0F2037;--muted:#5A6B82;--line:#D5E1F2;
+--head:'Sora',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--body);color:var(--ink);background:var(--mist);line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--sky),#8FB8FF);z-index:100}
+nav{position:fixed;top:0;left:0;right:0;z-index:90;transition:.35s;padding:18px 0}
+nav.solid{background:rgba(11,37,69,.92);backdrop-filter:blur(10px);padding:10px 0;box-shadow:0 6px 24px rgba(11,37,69,.18)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:var(--head);font-weight:700;color:#fff;font-size:1.1rem}
+.logo span{color:var(--sky)}
+nav ul{display:flex;gap:26px;list-style:none}
+nav ul a{color:#C9D9F2;font-size:.92rem;font-weight:500;padding:4px 0;border-bottom:2px solid transparent;transition:.25s}
+nav ul a:hover,nav ul a.on{color:#fff;border-color:var(--sky)}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
+/* hero */
+header.hero{position:relative;background:linear-gradient(160deg,var(--navy) 0%,var(--deep) 55%,#1B4A94 100%);color:#fff;padding:150px 0 110px;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.35;will-change:transform}
+.o1{width:380px;height:380px;background:var(--sky);top:-90px;right:-80px}
+.o2{width:300px;height:300px;background:#2E7BFF;bottom:-120px;left:-60px}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center}
+.hello{color:#9CC0FF;font-weight:500;margin-bottom:12px}
+h1{font-family:var(--head);font-size:clamp(2.3rem,5.6vw,4rem);line-height:1.08;letter-spacing:-.02em;margin-bottom:14px}
+h1 em{font-style:normal;background:linear-gradient(90deg,#8FB8FF,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:1.15rem;color:#C9D9F2;margin-bottom:18px;min-height:1.8em}
+.role b{color:#fff;font-weight:600;border-right:2px solid var(--sky);padding-right:4px;animation:blink .8s step-end infinite}
+@keyframes blink{50%{border-color:transparent}}
+.lead{max-width:560px;color:#D5E3F8;margin-bottom:30px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 26px;border-radius:999px;font-weight:600;font-size:.95rem;transition:.25s}
+.btn.p{background:var(--sky);color:#06214a}
+.btn.p:hover{background:#fff;transform:translateY(-2px)}
+.btn.g{border:1.5px solid rgba(255,255,255,.45);color:#fff}
+.btn.g:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.pic{width:150px;height:150px;border-radius:50%;padding:4px;background:linear-gradient(135deg,var(--sky),rgba(255,255,255,.7));box-shadow:0 14px 34px rgba(0,0,0,.28)}
+.pic img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 18%;display:block;border:3px solid var(--navy)}
+/* sections */
+section{padding:92px 0}
+section.alt{background:#fff}
+.tag{color:var(--blue);font-weight:600;font-size:.92rem;margin-bottom:6px}
+h2{font-family:var(--head);font-size:clamp(1.7rem,3.4vw,2.4rem);color:var(--navy);letter-spacing:-.01em;margin-bottom:12px}
+.sub{color:var(--muted);max-width:620px;margin-bottom:44px}
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:44px;align-items:start}
+.about p{color:#33465E;margin-bottom:14px}
+.facts{background:var(--ice);border:1px solid var(--line);border-radius:18px;padding:24px}
+.facts div{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.93rem}
+.facts div:last-child{border:0}
+.facts span{color:var(--muted)}
+.facts b{color:var(--navy);text-align:right;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.stat{background:linear-gradient(135deg,var(--deep),var(--blue));color:#fff;border-radius:16px;padding:22px;text-align:center}
+.stat strong{font-family:var(--head);font-size:2rem;display:block}
+.stat small{color:#CFE0FF}
+/* timeline */
+.tl{position:relative;padding-left:30px;border-left:2px solid var(--line)}
+.item{position:relative;margin-bottom:26px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 24px;transition:.3s}
+.item:hover{border-color:var(--sky);box-shadow:0 10px 28px rgba(31,95,191,.12);transform:translateX(4px)}
+.item::before{content:"";position:absolute;left:-38px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--sky);border:3px solid var(--mist);box-shadow:0 0 0 2px var(--sky)}
+.item .yr{color:var(--blue);font-weight:600;font-size:.85rem}
+.item h3{font-family:var(--head);font-size:1.05rem;color:var(--navy);margin:2px 0}
+.item p{color:var(--muted);font-size:.93rem}
+/* skills */
+.sk{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(31,95,191,.14);border-color:var(--sky)}
+.card h3{font-family:var(--head);font-size:1.02rem;color:var(--navy);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--ice);color:var(--deep);border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:.86rem;font-weight:500;transition:.2s}
+.chip:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.lang{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+.lang div{background:var(--navy);color:#fff;border-radius:14px;padding:12px 22px}
+.lang small{display:block;color:#9CC0FF}
+/* projects */
+.pj{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.proj{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:.3s}
+.proj:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(11,37,69,.16)}
+.proj .top{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;padding:26px;min-height:120px}
+.proj .top small{color:#BCD6FF;font-weight:500}
+.proj .top h3{font-family:var(--head);font-size:1.3rem;margin-top:4px}
+.proj .bd{padding:24px;flex:1;display:flex;flex-direction:column}
+.proj p{color:#40526B;font-size:.93rem;margin-bottom:12px}
+.proj ul{margin:0 0 16px 18px;color:#40526B;font-size:.9rem}
+.proj .chips{margin-top:auto}
+/* involvement */
+.act{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.act ul{list-style:none;margin-top:6px}
+.act li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:.93rem;color:#33465E}
+.act li:last-child{border:0}
+.act li b{color:var(--navy)}
+/* contact */
+#contact{background:linear-gradient(160deg,var(--navy),var(--deep));color:#fff}
+#contact h2{color:#fff}#contact .sub{color:#C9D9F2}#contact .tag{color:#9CC0FF}
+.ct{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ct a{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:22px;transition:.3s;display:block;overflow-wrap:anywhere}
+.ct a:hover{background:rgba(255,255,255,.16);transform:translateY(-5px)}
+.ct small{color:#9CC0FF;display:block;margin-bottom:4px}
+footer{background:#071A33;color:#8FA6C6;text-align:center;padding:22px;font-size:.85rem}
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.rv.l{transform:translateX(-40px)}.rv.r{transform:translateX(40px)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}
+#top{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:50%;border:0;background:var(--blue);color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:80}
+#top.show{opacity:1;pointer-events:auto}
+@media(max-width:860px){
+ .hero .wrap,.about,.act{grid-template-columns:1fr}
+ .pic{width:110px;height:110px;order:-1}
+ .sk,.pj,.ct{grid-template-columns:1fr}
+ .stats{grid-template-columns:1fr}
+ .burger{display:block}
+ nav ul{position:absolute;top:100%;left:0;right:0;background:var(--navy);flex-direction:column;gap:0;padding:8px 24px 16px;display:none}
+ nav ul.open{display:flex}nav ul a{display:block;padding:12px 0}
+ header.hero{padding-top:120px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.role b{animation:none}.orb{transform:none!important}
+}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav id="nav"><div class="wrap">
+ <a href="#home" class="logo">Kaveesha<span>.</span></a>
+ <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+ <ul id="menu">
+  <li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li>
+  <li><a href="#projects">Projects</a></li><li><a href="#involvement">Leadership</a></li><li><a href="#contact">Contact</a></li>
+ </ul></div></nav>
+
+<header class="hero" id="home">
+ <div class="orb o1" data-s=".08"></div><div class="orb o2" data-s="-.06"></div>
+ <div class="wrap">
+  <div>
+   <p class="hello">Hello, I'm</p>
+   <h1>Kaveesha <em>Nethmini</em></h1>
+   <p class="role">Business Information Systems Undergraduate &middot; <b id="type"></b></p>
+   <p class="lead">I'm a third-year BSc (Hons) student who enjoys turning business needs into working software. I build web applications and databases, and I lead student teams that run campus events.</p>
+   <div class="btns"><a class="btn p" href="#projects">View my projects</a><a class="btn g" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="pic"><img src="profile.jpg" alt="Portrait of Kaveesha Nethmini"></div>
+ </div>
+</header>
+
+<section id="about"><div class="wrap">
+ <p class="tag rv">About me</p><h2 class="rv">Where business meets technology</h2>
+ <div class="about">
+  <div class="rv l">
+   <p>I'm pursuing a BSc (Hons) in Business Information Systems at the University of Sri Jayewardenepura. My studies combine IT with management, so I think about both how a system works and why a business needs it.</p>
+   <p>I'm skilled in Python, PHP, HTML, CSS and MySQL, and I have built full projects covering public transport, water-quality analysis and salon queue management. I also enjoy learning new technologies and supporting day-to-day IT operations.</p>
+   <p>Outside lectures I serve as Assistant Secretary of the Student Association of Information Technology (S@IT) and take part in the Leo Club, where I have developed my leadership, communication and project coordination skills.</p>
+  </div>
+  <div class="facts rv r">
+   <div><span>Degree</span><b>BSc (Hons) Business Information Systems</b></div>
+   <div><span>University</span><b>University of Sri Jayewardenepura</b></div>
+   <div><span>Current GPA</span><b>3.6 / 4.0</b></div>
+   <div><span>Languages</span><b>Sinhala &amp; English (fluent)</b></div>
+   <div><span>Based in</span><b>Polonnaruwa, Sri Lanka</b></div>
+  </div>
+ </div>
+ <div class="stats">
+  <div class="stat rv"><strong><span class="cnt" data-to="3.6" data-d="1">0</span>/4.0</strong><small>Current GPA</small></div>
+  <div class="stat rv d1"><strong><span class="cnt" data-to="3">0</span></strong><small>Major projects</small></div>
+  <div class="stat rv d2"><strong><span class="cnt" data-to="7">0</span>+</strong><small>Events and initiatives supported</small></div>
+ </div>
+</div></section>
+
+<section id="education" class="alt"><div class="wrap">
+ <p class="tag rv">Education and qualifications</p><h2 class="rv">My academic journey</h2>
+ <p class="sub rv">From commerce and ICT at school to a business and IT degree, supported by professional certifications.</p>
+ <div class="tl">
+  <div class="item rv"><span class="yr">2024 – Present</span><h3>BSc (Hons) in Business Information Systems</h3><p>Department of Information Technology, Faculty of Management Studies and Commerce, University of Sri Jayewardenepura. Current GPA: 3.6 / 4.0.</p></div>
+  <div class="item rv"><span class="yr">2026</span><h3>Certificate Course in Agile Project Management</h3><p>University of Moratuwa</p></div>
+  <div class="item rv"><span class="yr">2024</span><h3>Advanced Diploma in English</h3><p>Britishway English Academy, Kandy</p></div>
+  <div class="item rv"><span class="yr">2023</span><h3>GCE Advanced Level</h3><p>A passes in ICT, Economics and Accounting. Royal Central College, Polonnaruwa.</p></div>
+  <div class="item rv"><span class="yr">2022</span><h3>AAT Passed Finalist</h3><p>Association of Accounting Technicians of Sri Lanka</p></div>
+  <div class="item rv"><span class="yr">2021</span><h3>Certificate Course in English</h3><p>Vocational Training Authority, Polonnaruwa</p></div>
+  <div class="item rv"><span class="yr">2020</span><h3>GCE Ordinary Level</h3><p>Six A passes including Mathematics, two B passes and one C pass. Royal Central College, Polonnaruwa.</p></div>
+ </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+ <p class="tag rv">Skills</p><h2 class="rv">What I bring to a team</h2>
+ <p class="sub rv">Technical foundations for building systems, plus the business and people skills to deliver them.</p>
+ <div class="sk">
+  <div class="card rv"><h3>Programming and web</h3><div class="chips"><span class="chip">Python</span><span class="chip">PHP (MVC)</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Streamlit</span></div></div>
+  <div class="card rv d1"><h3>Data and systems</h3><div class="chips"><span class="chip">MySQL</span><span class="chip">Database design</span><span class="chip">Data analysis</span><span class="chip">Systems analysis</span><span class="chip">Business process modelling</span><span class="chip">Git and GitHub</span></div></div>
+  <div class="card rv d2"><h3>Office and business tools</h3><div class="chips"><span class="chip">Microsoft Word</span><span class="chip">Microsoft Excel</span><span class="chip">PowerPoint</span><span class="chip">Accounting fundamentals</span><span class="chip">Agile project management</span></div></div>
+  <div class="card rv" style="grid-column:1/-1"><h3>Professional skills</h3><div class="chips"><span class="chip">Project management</span><span class="chip">Public relations</span><span class="chip">Teamwork</span><span class="chip">Time management</span><span class="chip">Leadership</span><span class="chip">Effective communication</span><span class="chip">Critical thinking</span><span class="chip">Problem solving</span><span class="chip">Event coordination</span></div></div>
+ </div>
+ <div class="lang rv"><div>Sinhala<small>Fluent</small></div><div>English<small>Fluent</small></div></div>
+</div></section>
+
+<section id="projects" class="alt"><div class="wrap">
+ <p class="tag rv">Projects</p><h2 class="rv">Systems I've built</h2>
+ <p class="sub rv">Each project solves a real-world problem, from planning the database to building the user interface.</p>
+ <div class="pj">
+  <article class="proj rv"><div class="top"><small>Transport &middot; Web platform</small><h3>CityLink</h3></div><div class="bd">
+   <p><b>Smart Public Transportation Management System.</b> A digital transit platform for Sri Lanka that improves urban mobility.</p>
+   <ul><li>Real-time vehicle tracking</li><li>Passenger booking</li><li>Cashless payments</li></ul>
+   <div class="chips"><span class="chip">Web platform</span><span class="chip">Booking</span><span class="chip">Payments</span></div></div></article>
+  <article class="proj rv d1"><div class="top"><small>Data analysis &middot; Python</small><h3>HydroSync</h3></div><div class="bd">
+   <p><b>Water Quality and Plankton Analysis System.</b> A Streamlit web app that replaces manual analysis with automated, repeatable results.</p>
+   <ul><li>Automated calculations</li><li>Data insights on water quality and plankton diversity</li><li>Certificate verification</li></ul>
+   <div class="chips"><span class="chip">Python</span><span class="chip">Streamlit</span></div></div></article>
+  <article class="proj rv d2"><div class="top"><small>Booking &middot; Full-stack</small><h3>Glamora</h3></div><div class="bd">
+   <p><b>Salon and Barber Queue Management System.</b> A multi-salon booking and live queue system that reduces waiting for customers.</p>
+   <ul><li>Role-based workflows for customers, barbers, owners and admins</li><li>Relational database design</li></ul>
+   <div class="chips"><span class="chip">PHP (MVC)</span><span class="chip">MySQL</span><span class="chip">JavaScript</span><span class="chip">HTML/CSS</span></div></div></article>
+ </div>
+</div></section>
+
+<section id="involvement"><div class="wrap">
+ <p class="tag rv">Leadership and activities</p><h2 class="rv">Beyond the classroom</h2>
+ <p class="sub rv">Student leadership and event work that built my teamwork, public relations and coordination skills.</p>
+ <div class="act">
+  <div class="card rv l"><h3>S@IT: Student Association of Information Technology</h3><p style="color:var(--blue);font-weight:600;font-size:.9rem">Assistant Secretary &middot; Oct 2025 – Present</p>
+   <ul><li><b>DHack 2026:</b> PR and Delegates member</li><li><b>Sparsha 2026:</b> Performance coordination crew, arranging performers and schedules</li><li><b>Enliven 2026:</b> Welcome event for new IT students</li><li><b>AlgoAce 2.0:</b> Campus Ambassador representing S@IT</li></ul></div>
+  <div class="card rv r"><h3>Leo Club of the University of Sri Jayewardenepura</h3><p style="color:var(--blue);font-weight:600;font-size:.9rem">Active Member &middot; Apr 2025 – Present</p>
+   <ul><li><b>SYNCHRO (2025):</b> Event management crew</li><li><b>School Revival Project (2026):</b> Event crew</li></ul></div>
+ </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+ <p class="tag rv">Contact</p><h2 class="rv">Let's connect</h2>
+ <p class="sub rv">I'm open to internships and entry-level roles in IT and business systems. Send me a message and I'll reply soon.</p>
+ <div class="ct">
+  <a class="rv" href="mailto:kaveeshanethmini258@gmail.com"><small>Email</small>kaveeshanethmini258@gmail.com</a>
+  <a class="rv d1" href="https://www.linkedin.com/in/kaveesha-nethmini-6548ba35b" target="_blank" rel="noopener"><small>LinkedIn</small>Connect with me</a>
+  <a class="rv d2" href="tel:+94711590666"><small>Phone</small>071 159 0666</a>
+ </div>
+</div></section>
+
+<footer>&copy; 2026 Kaveesha Nethmini &middot; Business Information Systems, University of Sri Jayewardenepura</footer>
+<button id="top" aria-label="Back to top">&uarr;</button>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const nav=$('#nav'),bar=$('#bar'),top=$('#top'),orbs=$$('.orb');
+const secs=[...$$('section')],links=[...$$('#menu a')];
+function onScroll(){
+ const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+ bar.style.width=(y/h*100)+'%';
+ nav.classList.toggle('solid',y>40);
+ top.classList.toggle('show',y>600);
+ orbs.forEach(o=>o.style.transform='translateY('+(y*o.dataset.s)+'px)');
+ let cur='';secs.forEach(s=>{if(y+120>=s.offsetTop)cur=s.id});
+ links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur));
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+top.onclick=()=>scrollTo({top:0});
+$('#burger').onclick=()=>$('#menu').classList.toggle('open');
+links.forEach(a=>a.onclick=()=>$('#menu').classList.remove('open'));
+/* reveal + counters */
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+ if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);
+ e.target.querySelectorAll('.cnt').forEach(c=>{
+  const to=+c.dataset.to,d=+c.dataset.d||0,t0=performance.now();
+  (function f(t){const p=Math.min((t-t0)/1200,1);c.textContent=(to*(1-Math.pow(1-p,3))).toFixed(d);if(p<1)requestAnimationFrame(f)})(t0);
+ });
+}),{threshold:.15});
+$$('.rv').forEach(el=>io.observe(el));
+/* typing */
+const words=['Web Developer','Database Enthusiast','Project Coordinator','Team Leader'],tp=$('#type');
+let w=0,c=0,del=false;
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){tp.textContent=words[0]}else{
+(function t(){const s=words[w];c+=del?-1:1;tp.textContent=s.slice(0,c);
+ let n=del?45:90;if(!del&&c===s.length){del=true;n=1400}else if(del&&c===0){del=false;w=(w+1)%words.length;n=350}
+ setTimeout(t,n)})();}
+</script>
+</body>
+</html>
